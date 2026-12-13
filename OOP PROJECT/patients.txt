@@ -1,0 +1,2 @@
+1|Mubeen|35|M|0300 1234556|Covid 19|Panadol once a day for 7 days |0
+2|Ali|19|M|0322 89098990|Not diagnosed|None|0
